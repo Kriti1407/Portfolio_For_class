@@ -1,0 +1,255 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+    color: #fff;
+    padding: 40px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3em;
+}
+
+header p {
+    font-size: 1.2em;
+}
+
+/* Sections */
+section {
+    padding: 60px 0;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #4e54c8;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
+}
+
+/* Project Gallery */
+.project-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.project-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
+}
+
+.pattern {
+    width: 100%;
+    height: 200px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* Pattern 1: Floating Circles */
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    opacity: 0.7;
+    animation: float 6s infinite ease-in-out;
+}
+.c1 { width: 30px; height: 30px; background: #ff6b6b; top: 20%; left: 10%; animation-delay: 0s;}
+.c2 { width: 40px; height: 40px; background: #feca57; top: 60%; left: 20%; animation-delay: 1s;}
+.c3 { width: 35px; height: 35px; background: #48dbfb; top: 30%; left: 50%; animation-delay: 2s;}
+.c4 { width: 25px; height: 25px; background: #1dd1a1; top: 70%; left: 70%; animation-delay: 3s;}
+.c5 { width: 50px; height: 50px; background: #ff9ff3; top: 10%; left: 80%; animation-delay: 4s;}
+.c6 { width: 20px; height: 20px; background: #5f27cd; top: 50%; left: 40%; animation-delay: 5s;}
+
+@keyframes float {
+    0% { transform: translateY(0);}
+    50% { transform: translateY(-30px);}
+    100% { transform: translateY(0);}
+}
+
+/* Pattern 2: Gradient Triangles */
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 25px solid transparent;
+    border-right: 25px solid transparent;
+    border-bottom: 50px solid #ff9ff3;
+    position: absolute;
+    opacity: 0.8;
+    animation: spin 8s infinite linear;
+}
+.t1 { top: 10%; left: 10%; animation-delay: 0s; border-bottom-color: #ff6b6b;}
+.t2 { top: 30%; left: 50%; animation-delay: 1s; border-bottom-color: #feca57;}
+.t3 { top: 50%; left: 30%; animation-delay: 2s; border-bottom-color: #48dbfb;}
+.t4 { top: 70%; left: 60%; animation-delay: 3s; border-bottom-color: #1dd1a1;}
+.t5 { top: 20%; left: 80%; animation-delay: 4s; border-bottom-color: #5f27cd;}
+
+@keyframes spin {
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(360deg);}
+}
+
+/* Pattern 3: Animated Waves */
+.wave {
+    position: absolute;
+    width: 200%;
+    height: 100%;
+    background: rgba(52, 152, 219, 0.4);
+    border-radius: 50%;
+    bottom: 0;
+    left: -50%;
+    animation: waveMove 6s infinite linear;
+}
+.w2 { background: rgba(46, 204, 113,0.4); animation-delay: 2s; }
+.w3 { background: rgba(231, 76, 60,0.4); animation-delay: 4s; }
+
+@keyframes waveMove {
+    0% { transform: translateX(0);}
+    100% { transform: translateX(50%);}
+}
+
+/* Pattern 4: Rotating Squares */
+.square {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background: #ff6b6b;
+    animation: rotateSquare 5s linear infinite;
+}
+.s1 { top: 10%; left: 10%; animation-delay:0s;}
+.s2 { top: 50%; left: 20%; animation-delay:1s;}
+.s3 { top: 30%; left: 60%; animation-delay:2s;}
+.s4 { top: 70%; left: 80%; animation-delay:3s;}
+
+@keyframes rotateSquare {
+    0% { transform: rotate(0deg);}
+    100% { transform: rotate(360deg);}
+}
+
+/* Pattern 5: Spiral Dots */
+.dot {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: #48dbfb;
+    animation: spiral 6s linear infinite;
+}
+.d1 { top: 10%; left: 50%; animation-delay:0s;}
+.d2 { top: 20%; left: 60%; animation-delay:1s;}
+.d3 { top: 30%; left: 40%; animation-delay:2s;}
+.d4 { top: 50%; left: 70%; animation-delay:3s;}
+.d5 { top: 60%; left: 20%; animation-delay:4s;}
+
+@keyframes spiral {
+    0% { transform: rotate(0deg) translateX(0);}
+    100% { transform: rotate(360deg) translateX(50px);}
+}
+
+/* Pattern 6: Hexagon Grid */
+.hex {
+    width: 60px;
+    height: 34px;
+    background: #ff9ff3;
+    position: absolute;
+    clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+    opacity: 0.8;
+    animation: hexMove 8s linear infinite;
+}
+.h1 { top:10%; left:10%;}
+.h2 { top:20%; left:50%;}
+.h3 { top:40%; left:30%;}
+.h4 { top:60%; left:60%;}
+.h5 { top:10%; left:80%;}
+.h6 { top:50%; left:70%;}
+
+@keyframes hexMove {
+    0% { transform: translateY(0);}
+    50% { transform: translateY(-20px);}
+    100% { transform: translateY(0);}
+}
+
+/* Pattern 7: Floating Triangles */
+.f1 { width:0; height:0; border-left:20px solid transparent; border-right:20px solid transparent; border-bottom:40px solid #1dd1a1; position:absolute; top:10%; left:10%; animation: floatTriangle 5s infinite;}
+.f2 { width:0; height:0; border-left:25px solid transparent; border-right:25px solid transparent; border-bottom:50px solid #ff6b6b; position:absolute; top:50%; left:30%; animation: floatTriangle 6s infinite;}
+.f3 { width:0; height:0; border-left:20px solid transparent; border-right:20px solid transparent; border-bottom:40px solid #feca57; position:absolute; top:30%; left:60%; animation: floatTriangle 7s infinite;}
+.f4 { width:0; height:0; border-left:25px solid transparent; border-right:25px solid transparent; border-bottom:50px solid #48dbfb; position:absolute; top:70%; left:80%; animation: floatTriangle 8s infinite;}
+
+@keyframes floatTriangle {
+    0% { transform: translateY(0);}
+    50% { transform: translateY(-20px);}
+    100% { transform: translateY(0);}
+}
+
+/* Pattern 8: Pulsing Circles */
+.pulse {
+    position:absolute;
+    width:30px; height:30px; border-radius:50%; background:#ff9ff3; animation:pulseAnim 2s infinite;
+}
+.p1 { top:10%; left:20%; animation-delay:0s;}
+.p2 { top:50%; left:50%; animation-delay:0.5s;}
+.p3 { top:30%; left:70%; animation-delay:1s;}
+
+@keyframes pulseAnim {
+    0%{ transform: scale(1);}
+    50%{ transform: scale(1.5);}
+    100%{ transform: scale(1);}
+}
+
+/* Pattern 9: Diagonal Stripes */
+.stripe { position:absolute; width:100%; height:10px; background:#1dd1a1; transform: rotate(45deg);}
+.s1 { top:20%; left:-20%;}
+.s2 { top:50%; left:-50%;}
+.s3 { top:70%; left:-70%;}
+
+/* Pattern 10: Animated Polygons */
+.poly { position:absolute; width:50px; height:50px; clip-path: polygon(50% 0%, 100% 25%, 80% 100%, 20% 100%, 0% 25%); background:#ff6b6b; animation: polyAnim 5s infinite;}
+.poly1 { top:10%; left:10%; animation-delay:0s;}
+.poly2 { top:50%; left:30%; animation-delay:1s;}
+.poly3 { top:30%; left:60%; animation-delay:2s;}
+
+@keyframes polyAnim { 0%{ transform: rotate(0deg);} 100%{ transform: rotate(360deg);} }
+
+/* Contact Section */
+#contact p { text-align:center; margin:10px 0; }
+
+/* Footer */
+footer { background:#4e54c8; color:#fff; text-align:center; padding:20px 0; }
